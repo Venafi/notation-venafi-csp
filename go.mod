@@ -45,5 +45,5 @@ require (
 	github.com/urfave/cli/v2 v2.27.7
 	github.com/venafi/vsign v1.0.4
 	github.com/veraison/go-cose v1.3.0
-	golang.org/x/crypto v0.59.0
+	golang.org/x/crypto v0.60.0
 )
